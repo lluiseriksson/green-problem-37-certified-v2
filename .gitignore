@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+lean/*.olean
+data/g37_k3_N13_s11.lrat.gz
+data/g37_k4_N10_s14.lrat.gz
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
